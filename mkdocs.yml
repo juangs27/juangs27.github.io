@@ -1,7 +1,9 @@
-site_name: User guide title
+site_name: Virginia Tech Library System User Guide
 site_url: https://juangs27.github.io/site
 theme:
   name: material
+  palette: 
+    primary: deep orange
   icon:
     admonition:
       note: octicons/tag-16
