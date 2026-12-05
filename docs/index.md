@@ -39,21 +39,21 @@ This user guide will show VT students, patrons, faculty, staff, and the general 
 ### Using the Basic Search Bar
 1. Start on the [Library Website](https://lib.vt.edu/) homepage.
 
-    ![Library Website main page](https://hackmd.io/_uploads/r1OFvFyTzl.png)
+    ![Library Website main page](pics/LibraryWebsiteMainPage.png)
     
 2. Click the homepage's main search bar to find a media by it's title, author, or subject.
 
-    ![Search Bar](https://hackmd.io/_uploads/HyK6DYyTMl.png)
+    ![Search Bar](pics/SearchBar.png)
     
 3. Type in terms or keywords related to your desired material topic.
 
-    ![Search Bar With Terms "Clown, It, Stephen King, Horror"](https://hackmd.io/_uploads/S10u_Y1pGg.png)
+    ![Search Bar With Terms "Clown, It, Stephen King, Horror"](pics/SearchBarWithTerms.png)
     
 :::info
 The dropdown menu labeled "Everything" next to the search bar allows for you to refine your search by categories like title and ISBN; the "Everything" option is the default.
 :::
 
-![Term Category Dropdown](https://hackmd.io/_uploads/rk8d8If6Gg.png)
+![Term Category Dropdown](pics/TermCategoryDropdown.png)
 
 4. Select a category in the "Everything" dropdown menu if necessary. 
 5. Click the teal magnifying glass search button. 
@@ -62,7 +62,7 @@ The dropdown menu labeled "Everything" next to the search bar allows for you to 
 There are buttons under the search bar that allow you to filter media to specific mediums (Books, Articles, Journals, and Video/Film). Choose your desired medium for refined search results; if you don't desire a specific medium continue working in the "All" section. 
 :::
 
-![Media Category Buttons](https://hackmd.io/_uploads/Sk3BsFJpfg.png)
+![Media Category Buttons](pics/MediaCategoryButtons.png)
 
 6. Click on the arrow to go to the next page if you can't find what you are looking for, or navigate to the [Advanced Search section.](#Using-the-Advanced-Search-Bar)
 
@@ -73,7 +73,7 @@ There are buttons under the search bar that allow you to filter media to specifi
 Online options for the resource will be displayed if available. The physical library location of the resource will also be offered by the search results.
 :::
 
-![Online Access Example](https://hackmd.io/_uploads/Hk9FxEGazg.png)
+![Online Access Example](pics/OnlineAccessExample.png)
 
 ### Using the Advanced Search Bar
 Advanced Search is used to find specific search results and materials. With Advanced Search, you can find: 
@@ -91,13 +91,13 @@ Advanced Search is used to find specific search results and materials. With Adva
 1. Navigate to the [Library Website](https://lib.vt.edu/) homepage. 
 2. Click the Advanced Search button under the “What Are You Looking For?” search bar.
 
-![Advanced Search option under the library's basic search bar](https://hackmd.io/_uploads/rJLcL3O6fx.png)
+![Advanced Search option under the library's basic search bar](pics/AdvancedSearchOption.png)
 
 :::info
 A new page should appear with a box titled "Search Criteria."  
 :::
 
-![Search Criteria box](https://hackmd.io/_uploads/BJ6p8nO6Gg.png)
+![Search Criteria box](pics/SearchCriteriaBox.png)
 
 >[!Important]
 >If you are not a student, continue to step 4.
@@ -106,22 +106,22 @@ If you **are a student**:
 
 1. Navigate to the upper right hand corner of the page and click “Sign in." A black box will appear with two login options.
 
-![Maroon search bar with the Sign in option](https://hackmd.io/_uploads/rJrlP3uazl.png)
+![Maroon search bar with the Sign in option](pics/SignInOption.png)
 
 2. Choose the “Virginia Tech Account” option. You will then be directed to VT’s login system page, and then you will be redirected back to the “Search Criteria” box once you successfully logged in.
 
-![VT's black library login option page ](https://hackmd.io/_uploads/H1w-w2_Tfl.png)
+![VT's black library login option page ](pics/VTLoginPage.png)
 
 3. Keep the “Everything” button in the "Search for" box selected unless you specifically want one of the other “Search for” options.  
 
-![Search for section in the Search Criteria box with the "Everything" option selected](https://hackmd.io/_uploads/HJ3Nuhuazl.png)  
+![Search for section in the Search Criteria box with the "Everything" option selected](pics/SearchCriteriaBox.png)  
 
 :::info
 The “Search filters” box allows you to search for specific key words, dates, authors, subjects, languages, and more.
 :::
 4. Keep the “any field” search filter on unless looking for a specific field that is listed in the dropdown menu.
 
-![Search filters section](https://hackmd.io/_uploads/H1-d4xtaGe.png)
+![Search filters section](pics/SearchFilters.png)
 
 5. Keep the “contains” filter on unless looking for a specific wording phrase. 
 :::info
@@ -129,7 +129,7 @@ The “contains” search filter allows you to narrow or broaden your search res
 :::
 6. Type in your desired search term in the “Enter a search term” filter; this allows you to search terms and phrases specific to your wanted search result.
 
-![Search filters section with "public health" as the entered search term](https://hackmd.io/_uploads/H1ZDYh_Tfg.png)
+![Search filters section with "public health" as the entered search term](pics/SearchFiltersPubHealth.png)
 
 7. Press the “Search” button in the bottom right corner of the “Search Criteria” box if you do not wish to refine your search more.
 
@@ -139,18 +139,18 @@ The “contains” search filter allows you to narrow or broaden your search res
 #### "AND" & "OR" Search Filters 
 The **“AND”** filter allows you to search for two topics of materials simultaneously, and will generate results for both of your topics. 
 
-![Search filters section with "AND" selected](https://hackmd.io/_uploads/H1g4c3daGx.png)
+![Search filters section with "AND" selected](pics/ANDExample.png)
 
 The **“OR”** filter–located in the “AND” dropdown menu–allows you to search for two material topics, but it will only generate results from the topic that has more options/works. 
 
-![Search filters section with "OR" selected](https://hackmd.io/_uploads/BkXHqnuTGx.png)
+![Search filters section with "OR" selected](pics/ORExample.png)
 
 #### Using "AND": 
 1. Follow steps 4-7 in the [Advanced Search section.](#Using-the-Advanced-Search-Bar) You must enter a search term in the first “Enter a search term” filter before proceeding to step 2.
 2. Click the “AND” option in the “Search filters” section–entering information into the “Any field” and “contains” search filters are optional. 
 3. Enter a second search term in the “Enter a search term” filter.
 
-![Search filters section with "AND" selected, and public health is the first search term and medical school is the second search term](https://hackmd.io/_uploads/BJhZo3Oafg.png)
+![Search filters section with "AND" selected, and public health is the first search term and medical school is the second search term](pics/ANDPubSchool.png)
 
 4. Press the “SEARCH” button in the button right corner of the “Search Criteria” box if you do not wish to refine your search more or proceed to the [Material Type Section](#Material-Type-Section) section. 
 
@@ -159,7 +159,7 @@ The **“OR”** filter–located in the “AND” dropdown menu–allows you to
 2. Click the “OR” option in the dropdown box labeled “AND.” 
 3. Enter a second search term in the “Enter a search term” filter.
 
-![Search filters section with "OR" selected, and public health is the first search term and medical school is the second search term](https://hackmd.io/_uploads/BJyBsn_6fx.png)
+![Search filters section with "OR" selected, and public health is the first search term and medical school is the second search term](pics/ORPubSchool.png)
 
 4. Press the “SEARCH” button in the button right corner of the “Search Criteria” box if you do not wish to refine your search more or proceed to the [Material Type Section](#Material-Type-Section). 
 
@@ -168,11 +168,11 @@ The Material Type section is **optional** and allows you to search for specific 
 
 1. Navigate to the right of the “Search filters” box and click the "All items" dropdown arrow under “Material Type”.
  
-![Material Type section](https://hackmd.io/_uploads/H1mTLeKTGg.png =50%x)
+![Material Type section](pics/MaterialTypeSection.png)
 
 2. Click your desired material option that appears in the “Material Type” dropdown menu. 
 
-![All items dropdown menu options](https://hackmd.io/_uploads/HkED3h_pfg.png =50%x)
+![All items dropdown menu options](pics/AllItemsDropdown.png)
 
 >[!Note]
 >The “Language”, “Start Date”, and “End Date” search filters under the “Material Type” section are optional, and can be filled out if needed.
@@ -183,11 +183,11 @@ Citations provided by the library system are located under the “Send to” hea
 
 **Do not use** the citation button unless the specific edition you need is listed. 
 
-![Public Health journal example with citation section selected and displayed](https://hackmd.io/_uploads/S1xr0n_pMx.png)
+![Public Health journal example with citation section selected and displayed](pics/PubHealthJournalEx.png)
 
  The Citation Linker located in the maroon header should not be used either.
  
-![Citation Linker section](https://hackmd.io/_uploads/rJ4LAndaGx.png =90%x)
+![Citation Linker section](pics/CitationLinker.png)
 
 #### **Online Citation Resources:**
 For accurate citations, please consult the following resources below:
@@ -203,7 +203,7 @@ VT’s library has over 800 databases that offer journals, articles, videos, boo
 
 Databases have icons located next to the database title that indicate the various characteristics of the database. The icon legend can be found on the right side of the screen next to the generated database results. 
 
-![Database Icon Legend](https://hackmd.io/_uploads/r1gfOeFpze.png =40%x)
+![Database Icon Legend](pics/DBIconLegend.png)
 
 It is best to search for **non-specific** database topics to broaden your search results.
 
@@ -213,7 +213,7 @@ It is best to search for **non-specific** database topics to broaden your search
 #### Accessing Databases
 Click the Databases button located under the Basic Search Bar to start. You will be redirected to a page titled, “A-Z Databases”. 
 
-![Databases option under the library's basic search bar](https://hackmd.io/_uploads/ryu0y6_pMx.png =85%x)
+![Databases option under the library's basic search bar](pics/SearchBar.png)
 
 The 811 database options are **alphabetically organized** so individuals can search for their database alphabetically if needed. The “all” button lists all of the databases on one page in alphabetical order. 
 
@@ -222,14 +222,14 @@ To search for a database alphabetically, click your desired letter, and continue
 #### General Database Search Based on Title or Keywords
 1. Click the database search labeled, “Database Title / Keyword” and type your desired word or phrases. 
 
-![Databse search bar with "libraries" search term](https://hackmd.io/_uploads/Hy-5xTOpzg.png)
+![Databse search bar with "libraries" search term](pics/DBSearchLib.png)
 
 2. Click the maroon “Search” button with the magnifying glass icon located next to the search bar; results will vary by topic.
 :::info
 The number of databases found will appear under the search bar, and the titles of the databases will appear orange.
 :::
 
-![Databases search results for "libraries"](https://hackmd.io/_uploads/Bk_jeadpze.png =80%x)
+![Databases search results for "libraries"](pics/DBSearchResults.png)
 
 3. Scroll down the page and look at the generated results.
 4. Click the title of the desired database once found. You will be redirected to the specific database page and the resources available; **if asked to sign in, use your VT login credentials to do so**.
@@ -240,15 +240,15 @@ The search bar located under “A-Z” is where you can refine your search topic
 
 - The “Subjects” dropdown menu lists 8 options that correspond to VT’s different colleges.
 
-![Databases Subject dropdown menu options](https://hackmd.io/_uploads/H1o0a6upfe.png)
+![Databases Subject dropdown menu options](pics/DBSubjectDropdown.png)
 
 - The “Type” dropdown menu allows for you to search for the form of content you want, like catalogs and multimedia.
 
-![Databases Type dropdown menu options](https://hackmd.io/_uploads/HkxgCa_afl.png)
+![Databases Type dropdown menu options](pics/DBTypeDropdown.png)
 
 - The “Vendors” dropdown menu lists various organizations and institutions’ information, websites, and resources that are included in the databases.
 
-![Databases Vendors dropdown menu options](https://hackmd.io/_uploads/rkkbAa_TGl.png)
+![Databases Vendors dropdown menu options](pics/DBVendorDropdown.png)
 
 All 3 filters can be **used at the same time**, and information can be typed into the "Database Title/Keyword” bar simultaneously. 
 
