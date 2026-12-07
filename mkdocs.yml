@@ -18,6 +18,11 @@ theme:
       bug: octicons/bug-16
       example: octicons/beaker-16
       quote: octicons/quote-16
+nav:
+  - "Overview": index.md
+  - "How to Find and Borrow Media": media.md
+  - "Understanding Databases": db.md
+  - "Interloan Request": illiad.md
 markdown_extensions:
   - admonition
   - pymdownx.details
