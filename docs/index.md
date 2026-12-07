@@ -347,7 +347,8 @@ You also have the ability to check any request history under the "Requests Being
 
 ## Resources
 If you need additional guidance or help on these topics, please reference the resources below.
-* [Virginia Tech University Libraries](https://lib.vt.edu/index.html) 
-* [Ask a Librarian](https://lib.vt.edu/find-borrow/ask.html)
-* [LibAnswers](https://ask.lib.vt.edu/) 
-* [Library Help - Home](https://guides.lib.vt.edu/LibraryHelp) 
+
+- [Virginia Tech University Libraries](https://lib.vt.edu/index.html) 
+- [Ask a Librarian](https://lib.vt.edu/find-borrow/ask.html)
+- [LibAnswers](https://ask.lib.vt.edu/) 
+- [Library Help - Home](https://guides.lib.vt.edu/LibraryHelp) 
