@@ -257,7 +257,7 @@ To use the filters:
 1. Click the desired filter(s) dropdown arrow(s); add a title or keywords into the main search bar as needed.
 2. Choose the desired filter option(s); the filter option box will appear in place of the filter title  when successfully clicked.  
 
-![Databases search example with "Business" chosen in the Subjects dropdown menu](https://hackmd.io/_uploads/S1etIfpuaMx.png)
+![Databases search example with "Business" chosen in the Subjects dropdown menu](pics/807databases.png)
 
 >[!Note]
 >More than one option can be chosen in each filter category.
@@ -269,9 +269,9 @@ To use the filters:
 
 To deselect a filter(s) click the filter box’s dropdown arrow and press the selected filter option(s); the deselected filter will not be blue nor have a check mark to the right of it. 
 
-![Databases search example with "Business" chosen in the Subjects dropdown menu; highlited blue and has a checkmark](https://hackmd.io/_uploads/rJhoMpOpfe.png)
+![Databases search example with "Business" chosen in the Subjects dropdown menu; highlited blue and has a checkmark](pics/businessdatabases.png)
 
-![Databases search example with "Agriculture and Life Sciences" selected in the Subjects dropdown menu](https://hackmd.io/_uploads/S1rnz6d6zx.png)
+![Databases search example with "Agriculture and Life Sciences" selected in the Subjects dropdown menu](pics/agandlifesciencesdatabases.png)
 
 
 ## Interloan Request
@@ -289,61 +289,61 @@ Students and faculty can request various forms of media, and usually receive it 
 
 [ILLiad](https://vt.hosts.atlas-sys.com/logon) (University Libraries' interlibrary loan system) webpage.
 
-![Virginia Tech's ILLIad log in page](https://hackmd.io/_uploads/rJlYJLZTfg.png)
+![Virginia Tech's ILLIad log in page](pics/loginpageilliad.png)
 
 2. Type your personal and VT account information into the "New User Registration for ILLiad" section to register. 
 
-![ILLiad's user registration page with the blank user information boxes](https://hackmd.io/_uploads/HkDwZ8baGl.png)
+![ILLiad's user registration page with the blank user information boxes](pics/newregistrationilliad.png)
 
 3. Select Delivery Methods for future interlibrary loans.
 
-![Delivery methods page for interlibrary loan media, Delivery Location is currently "Newman User Services Desk", Preferred Loan Delivery Method is currently "Hold for Pickup"](https://hackmd.io/_uploads/ry_iCLWpGe.png)
+![Delivery methods page for interlibrary loan media, Delivery Location is currently "Newman User Services Desk", Preferred Loan Delivery Method is currently "Hold for Pickup"](pics/deliverymethodilliad.png)
 
 4. Select the "Submit Information" button once all required sections are complete.  
 
-![ILLiad's sumit information button and cancel/exit system page](https://hackmd.io/_uploads/rkFryDW6Ge.png)
+![ILLiad's sumit information button and cancel/exit system page](pics/submitinformationilliad.png)
 
 ### Requesting Interloan Media
 
 5. Click the drop down arrow next to "Place a Request" and select the type of media you desire to request.
 
-![Place of Request page that allows users to choose their type of media](https://hackmd.io/_uploads/ByRRJvWTfx.png)
+![Place of Request page that allows users to choose their type of media](pics/placearequestilliad.png)
 
 >[!Note]
 >This example is about requesting an article, so the process of using ILLiad may look different when requesting other materials.
 6. Fill in the sections with specific information pertaining to the media you are requesting. 
 
-![Article request page (example specific) that lists blank information fields](https://hackmd.io/_uploads/SJXC7wZ6Mx.png)
+![Article request page (example specific) that lists blank information fields](pics/articlerequestpageilliad.png)
 
 7. Specify whether you can accept media in another language besides English.
 
-![Media language information field (example specific)](https://hackmd.io/_uploads/HkN3Xw-6fe.png)
+![Media language information field (example specific)](pics/acceptingitemindifferentlangilliad.png)
 
 8. Input the date when you will be finished using the resource.
 
-![Resource return/finsih date information field](https://hackmd.io/_uploads/HyQkrqbazx.png)
+![Resource return/finsih date information field](pics/datenotwantedafterlilliad.png)
 
 9. Click the "Submit Request" button when you complete all of the section inquiries. 
 
 >[!Note] 
 >If you want to start the form over, click the "Clear Form" button. If you do not want to proceed with the form, click the "Cancel - Return to Main Menu" button. 
 
-![Field for input about where user learned of the media/item](https://hackmd.io/_uploads/HkhBSqZTfe.png)
+![Field for input about where user learned of the media/item](pics/submitrequestbuttonilliad.png)
 
 10. Once you are done, the page will refresh to the homepage and a request confirmation will display. 
 
-![Request Notification shows up in homepage. It includes a Transaction Number](https://hackmd.io/_uploads/rkGkx6cTze.png)
+![Request Notification shows up in homepage. It includes a Transaction Number](pics/homepageafterrequestilliad.png)
 
 :::info
 If you decide you need to edit the request, select the "Edit" option. If you no longer want the request, select either the "Cancel Request" or "Close Request" option. Furthermore, you can view the details of the request if you click the "Details" button. 
 :::
 
-![Outstaning Request options include: edit, cancel, clone and details](https://hackmd.io/_uploads/BytMGTcTfl.png)
+![Outstaning Request options include: edit, cancel, clone and details](pics/detailsandactionsilliad.png)
 
 >[!Note]
 You also have the ability to check any request history under the "Requests Being Processed" tab if needed.
 
-![Requests Being Processed tab Dropdown with options to see completed, cancelled, or all requests](https://hackmd.io/_uploads/Bkl9mp96Ml.png)
+![Requests Being Processed tab Dropdown with options to see completed, cancelled, or all requests](pics/laststepiiliad.png)
 
 ## Resources
 If you need additional guidance or help on these topics, please reference the resources below.
