@@ -32,8 +32,9 @@ This user guide will show VT students, patrons, faculty, staff, and the general 
 - Make an interloan request 
 - Access additional library resources 
 
->[!Note]
->This document shows individuals how to access **some** of the most used media and resources the library offers; it is not a comprehensive guide of all the services that VT's library offers.
+!!! note 
+
+    This document shows individuals how to access **some** of the most used media and resources the library offers; it is not a comprehensive guide of all the services that VT's library offers.
 
 ## How to Find and Borrow Media
 ### Using the Basic Search Bar
@@ -49,18 +50,19 @@ This user guide will show VT students, patrons, faculty, staff, and the general 
 
     ![Search Bar With Terms "Clown, It, Stephen King, Horror"](https://hackmd.io/_uploads/S10u_Y1pGg.png)
     
-:::info
-The dropdown menu labeled "Everything" next to the search bar allows for you to refine your search by categories like title and ISBN; the "Everything" option is the default.
-:::
+!!! info
+    The dropdown menu labeled "Everything" next to the search bar allows for you to refine your search by categories like title and ISBN; the "Everything" option is the default.
+
 
 ![Term Category Dropdown](https://hackmd.io/_uploads/rk8d8If6Gg.png)
 
 4. Select a category in the "Everything" dropdown menu if necessary. 
 5. Click the teal magnifying glass search button. 
 
-:::info
-There are buttons under the search bar that allow you to filter media to specific mediums (Books, Articles, Journals, and Video/Film). Choose your desired medium for refined search results; if you don't desire a specific medium continue working in the "All" section. 
-:::
+!!! info
+    
+    There are buttons under the search bar that allow you to filter media to specific mediums (Books, Articles, Journals, and Video/Film). Choose your desired medium for refined search results; if you don't want a specific medium continue working in the "All" section. 
+
 
 ![Media Category Buttons](https://hackmd.io/_uploads/Sk3BsFJpfg.png)
 
@@ -69,9 +71,10 @@ There are buttons under the search bar that allow you to filter media to specifi
 ![Page Selector on Page 1, 10 Results Per Page is selected](pics/PageSelector.png)
 
 7. Click on your preferred medium once found. 
-:::info
-Online options for the resource will be displayed if available. The physical library location of the resource will also be offered by the search results.
-:::
+!!! info
+   
+    Online options for the resource will be displayed if available. The physical library location of the resource will also be offered by the search results.
+
 
 ![Online Access Example](https://hackmd.io/_uploads/Hk9FxEGazg.png)
 
@@ -93,14 +96,15 @@ Advanced Search is used to find specific search results and materials. With Adva
 
 ![Advanced Search option under the library's basic search bar](https://hackmd.io/_uploads/rJLcL3O6fx.png)
 
-:::info
-A new page should appear with a box titled "Search Criteria."  
-:::
+!!! info
+
+    A new page should appear with a box titled "Search Criteria."  
+
 
 ![Search Criteria box](https://hackmd.io/_uploads/BJ6p8nO6Gg.png)
 
->[!Important]
->If you are not a student, continue to step 4.
+!!! note
+    If you are not a student, continue to step 4.
 
 If you **are a student**: 
 
@@ -116,25 +120,25 @@ If you **are a student**:
 
 ![Search for section in the Search Criteria box with the "Everything" option selected](https://hackmd.io/_uploads/HJ3Nuhuazl.png)  
 
-:::info
-The “Search filters” box allows you to search for specific key words, dates, authors, subjects, languages, and more.
-:::
-4. Keep the “any field” search filter on unless looking for a specific field that is listed in the dropdown menu.
+!!! info
+    The “Search filters” box allows you to search for specific key words, dates, authors, subjects, languages, and more.
+
+1. Keep the “any field” search filter on unless looking for a specific field that is listed in the dropdown menu.
 
 ![Search filters section](https://hackmd.io/_uploads/H1-d4xtaGe.png)
 
 5. Keep the “contains” filter on unless looking for a specific wording phrase. 
-:::info
-The “contains” search filter allows you to narrow or broaden your search results by phrase specification.
-:::
+!!! info
+    The “contains” search filter allows you to narrow or broaden your search results by phrase specification.
+
 6. Type in your desired search term in the “Enter a search term” filter; this allows you to search terms and phrases specific to your wanted search result.
 
 ![Search filters section with "public health" as the entered search term](https://hackmd.io/_uploads/H1ZDYh_Tfg.png)
 
 7. Press the “Search” button in the bottom right corner of the “Search Criteria” box if you do not wish to refine your search more.
 
->[!Tip]
->Proceed to the [Understanding Databases](#Understanding-Databases) section if you want website-based materials that pertain only to one topic.
+!!! tip
+    Proceed to the [Understanding Databases](#Understanding-Databases) section if you want website-based materials that pertain only to one topic.
 
 #### "AND" & "OR" Search Filters 
 The **“AND”** filter allows you to search for two topics of materials simultaneously, and will generate results for both of your topics. 
@@ -174,8 +178,8 @@ The Material Type section is **optional** and allows you to search for specific 
 
 ![All items dropdown menu options](https://hackmd.io/_uploads/HkED3h_pfg.png =50%x)
 
->[!Note]
->The “Language”, “Start Date”, and “End Date” search filters under the “Material Type” section are optional, and can be filled out if needed.
+!!! note
+    The “Language”, “Start Date”, and “End Date” search filters under the “Material Type” section are optional, and can be filled out if needed.
 3. Press the “Search” button in the button right corner of the “Search Criteria” box. 
 
 ### Citation Information
@@ -207,8 +211,8 @@ Databases have icons located next to the database title that indicate the variou
 
 It is best to search for **non-specific** database topics to broaden your search results.
 
->[!Note]
-> You must be a VT student, faculty, or staff member to access some of the library databases. Different databases will send you to different sign-in pages; use your VT login credentials for each login page.
+!!! note
+    You must be a VT student, faculty, or staff member to access some of the library databases. Different databases will send you to different sign-in pages; use your VT login credentials for each login page.
 
 #### Accessing Databases
 Click the Databases button located under the Basic Search Bar to start. You will be redirected to a page titled, “A-Z Databases”. 
@@ -225,9 +229,9 @@ To search for a database alphabetically, click your desired letter, and continue
 ![Databse search bar with "libraries" search term](https://hackmd.io/_uploads/Hy-5xTOpzg.png)
 
 2. Click the maroon “Search” button with the magnifying glass icon located next to the search bar; results will vary by topic.
-:::info
-The number of databases found will appear under the search bar, and the titles of the databases will appear orange.
-:::
+!!! info
+    The number of databases found will appear under the search bar, and the titles of the databases will appear orange.
+
 
 ![Databases search results for "libraries"](https://hackmd.io/_uploads/Bk_jeadpze.png =80%x)
 
@@ -259,8 +263,8 @@ To use the filters:
 
 ![Databases search example with "Business" chosen in the Subjects dropdown menu](https://hackmd.io/_uploads/S1etIfpuaMx.png)
 
->[!Note]
->More than one option can be chosen in each filter category.
+!!! note
+    More than one option can be chosen in each filter category.
 3. Press the maroon “Search” button with the magnifying glass icon.
 4. Scroll down the page and look at the generated results.
 5. Click the title of the desired database once found. You will be redirected to the specific database page and the resources available; **if asked to sign in, use your VT login  to do so**.
@@ -282,8 +286,8 @@ While there is not a strict limit on how many materials you can request, a maxim
 ### **Setting Up an ILLiad Account**
 Students and faculty can request various forms of media, and usually receive it within 2 weeks, through the ILLiad system.
 
->[!Note]
->You must be a VT student, faculty, or staff member to use the ILLiad system.
+!!! note
+    You must be a VT student, faculty, or staff member to use the ILLiad system.
 
 1. Click the "Log in" button on Virginia Tech's 
 
@@ -309,9 +313,9 @@ Students and faculty can request various forms of media, and usually receive it 
 
 ![Place of Request page that allows users to choose their type of media](https://hackmd.io/_uploads/ByRRJvWTfx.png)
 
->[!Note]
->This example is about requesting an article, so the process of using ILLiad may look different when requesting other materials.
-6. Fill in the sections with specific information pertaining to the media you are requesting. 
+!!! note
+    This example is about requesting an article, so the process of using ILLiad may look different when requesting other materials.
+1. Fill in the sections with specific information pertaining to the media you are requesting. 
 
 ![Article request page (example specific) that lists blank information fields](https://hackmd.io/_uploads/SJXC7wZ6Mx.png)
 
@@ -325,8 +329,8 @@ Students and faculty can request various forms of media, and usually receive it 
 
 9. Click the "Submit Request" button when you complete all of the section inquiries. 
 
->[!Note] 
->If you want to start the form over, click the "Clear Form" button. If you do not want to proceed with the form, click the "Cancel - Return to Main Menu" button. 
+!!! note
+    If you want to start the form over, click the "Clear Form" button. If you do not want to proceed with the form, click the "Cancel - Return to Main Menu" button. 
 
 ![Field for input about where user learned of the media/item](https://hackmd.io/_uploads/HkhBSqZTfe.png)
 
@@ -334,14 +338,14 @@ Students and faculty can request various forms of media, and usually receive it 
 
 ![Request Notification shows up in homepage. It includes a Transaction Number](https://hackmd.io/_uploads/rkGkx6cTze.png)
 
-:::info
-If you decide you need to edit the request, select the "Edit" option. If you no longer want the request, select either the "Cancel Request" or "Close Request" option. Furthermore, you can view the details of the request if you click the "Details" button. 
-:::
+!!! info
+    If you decide you need to edit the request, select the "Edit" option. If you no longer want the request, select either the "Cancel Request" or "Close Request" option. Furthermore, you can view the details of the request if you click the "Details" button. 
 
-![Outstaning Request options include: edit, cancel, clone and details](https://hackmd.io/_uploads/BytMGTcTfl.png)
 
->[!Note]
-You also have the ability to check any request history under the "Requests Being Processed" tab if needed.
+![Outstanding request options include: edit, cancel, clone and details](https://hackmd.io/_uploads/BytMGTcTfl.png)
+
+!!! note
+    You also have the ability to check any request history under the "Requests Being Processed" tab if needed.
 
 ![Requests Being Processed tab Dropdown with options to see completed, cancelled, or all requests](https://hackmd.io/_uploads/Bkl9mp96Ml.png)
 
