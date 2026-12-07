@@ -3,7 +3,7 @@ site_url: https://juangs27.github.io/site
 theme:
   name: material
   palette: 
-    primary: deep orange
+    primary: indigo
   icon:
     admonition:
       note: octicons/tag-16
